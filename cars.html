@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cars for Sale in Dubai — Thunder Motors</title>
+  <meta name="description" content="Search Thunder Motors inventory — best cars in Dubai. Filter by make, model, price. Verified listings with price and inspection reports." />
+  <meta name="keywords" content="cars for sale Dubai, buy cars Dubai, used cars Dubai, Thunder Motors cars" />
+  <link rel="canonical" href="https://yourdomain.com/cars.html" />
+  <link rel="alternate" hreflang="en" href="https://yourdomain.com/cars.html" />
+  <meta name="robots" content="index,follow" />
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Cars for Sale in Dubai — Thunder Motors" />
+  <meta property="og:description" content="Verified car listings in Dubai. Browse by make, model and price." />
+  <meta property="og:image" content="https://yourdomain.com/assets/og-cars.jpg" />
+
+  <style>
+    :root{--bg:#071018;--panel:#081420;--accent:#ffb300;--muted:#9aa6b2;--maxw:1200px;font-family:Inter,system-ui,Roboto,Arial}
+    body{margin:0;background:var(--bg);color:#e6eef6}
+    .container{max-width:var(--maxw);margin:0 auto;padding:18px}
+    header{background:linear-gradient(90deg,rgba(255,179,0,0.06),transparent);padding:12px}
+    nav a{color:#e6eef6;text-decoration:none;margin-right:12px}
+    .filters{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.06));padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px;display:block}
+    .price{color:var(--accent);font-weight:700}
+    .btn{background:var(--accent);color:#071018;padding:8px 12px;border-radius:8px;text-decoration:none;display:inline-block}
+    footer{margin-top:28px;padding:12px;color:var(--muted);font-size:0.95rem;border-top:1px solid rgba(255,255,255,0.02)}
+  </style>
+
+  <!-- JSON-LD: Breadcrumb + Products (sample listings) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {"@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://yourdomain.com/index.html"},
+        {"@type":"ListItem","position":2,"name":"Cars","item":"https://yourdomain.com/cars.html"}
+      ]},
+      {
+        "@type":"Product",
+        "name":"Mercedes S350 2017",
+        "image":["https://yourdomain.com/assets/mercedes-s350.jpg"],
+        "description":"Mercedes S350 2017 — 62,000 km, full service history, single owner.",
+        "sku":"TM-MERC-2017-001",
+        "brand":{"@type":"Brand","name":"Mercedes"},
+        "offers":{"@type":"Offer","url":"https://yourdomain.com/cars.html#merc-s350","priceCurrency":"AED","price":"95000","availability":"https://schema.org/InStock"}
+      },
+      {
+        "@type":"Product",
+        "name":"BMW 520i 2019",
+        "image":["https://yourdomain.com/assets/bmw-520.jpg"],
+        "description":"BMW 520i 2019 — 35,000 km, excellent condition, verified inspection.",
+        "sku":"TM-BMW-2019-001",
+        "brand":{"@type":"Brand","name":"BMW"},
+        "offers":{"@type":"Offer","url":"https://yourdomain.com/cars.html#bmw-520","priceCurrency":"AED","price":"82000","availability":"https://schema.org/InStock"}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="container" role="banner">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div style="font-weight:800">Thunder Motors</div>
+      <nav aria-label="Main nav"><a href="index.html">Home</a><a href="cars.html">Cars</a><a href="about.html">About</a></nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <h1>Cars for Sale — Dubai</h1>
+    <p class="muted">Filter and compare our inspected inventory. Click a listing to contact the seller and request a full vehicle report.</p>
+
+    <section class="filters" aria-label="Filters">
+      <form action="cars.html" method="get" style="display:flex;gap:8px;flex-wrap:wrap">
+        <select name="make" aria-label="Filter by make"><option value="">Any make</option><option>Mercedes</option><option>BMW</option><option>Toyota</option></select>
+        <select name="minprice"><option value="">Min price</option><option value="20000">20,000 AED</option></select>
+        <select name="maxprice"><option value="">Max price</option><option value="150000">150,000 AED</option></select>
+        <button class="btn" type="submit">Apply</button>
+      </form>
+    </section>
+
+    <section aria-label="Listings">
+      <div class="grid">
+        <article id="merc-s350" class="card" aria-labelledby="merc-title">
+          <img loading="lazy" src="https://images.clickdealer.co.uk/vehicles/5423/5423144/large2/128287900.jpg" alt="Mercedes S350 2017 front view"
+               srcset="https://images.clickdealer.co.uk/vehicles/5423/5423144/large2/128287900.jpg"
+               sizes="(max-width:600px) 100vw, 360px">
+          <h2 id="merc-title">Mercedes S350 2017</h2>
+          <p class="price">AED 95,000</p>
+          <p class="muted">62,000 km • Full service history • Single owner</p>
+          <p><a class="btn" href="#contact-merc">Contact</a></p>
+        </article>
+
+        <article id="bmw-520" class="card" aria-labelledby="bmw-title">
+          <img loading="lazy" src="https://hips.hearstapps.com/hmg-prod/images/p90244780-highres-1560791619.jpg" alt="BMW 520i 2019 side view"
+               srcset="https://hips.hearstapps.com/hmg-prod/images/p90244780-highres-1560791619.jpg" sizes="(max-width:600px) 100vw, 360px">
+          <h2 id="bmw-title">BMW 520i 2019</h2>
+          <p class="price">AED 82,000</p>
+          <p class="muted">35,000 km • Verified inspection</p>
+          <p><a class="btn" href="#contact-bmw">Contact</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact-forms" style="margin-top:20px">
+      <h2>Contact seller</h2>
+      <form id="contact" action="#" method="post" style="display:grid;gap:8px;max-width:620px">
+        <label><input name="name" placeholder="Your name" required /></label>
+        <label><input type="email" name="email" placeholder="Email" required /></label>
+        <label><textarea name="message" placeholder="Message (which car?)" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Send enquiry</button>
+      </form>
+      <p class="muted" style="margin-top:8px">Or call us: +971-555-555-555</p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p class="muted">© <span id="yr"></span> Thunder Motors — Best cars in Dubai</p>
+  </footer>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
